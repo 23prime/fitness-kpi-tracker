@@ -6,6 +6,7 @@
   "minimumReleaseAge": "3 days",
   "automerge": true,
   "automergeType": "pr",
+  "platformAutomerge": false,
   "semanticCommits": "enabled",
   "semanticCommitType": "deps",
   "semanticCommitScope": null,
